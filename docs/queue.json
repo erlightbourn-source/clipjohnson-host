@@ -187,6 +187,68 @@
       "tiktok_sound": "TikTok sound: Storm's Crest - Rhythm Pants at -20 dB"
     },
     {
+      "clip_id": "OSuJcattPt8_m301",
+      "title": "Rick sticks an 80-yard wedge after Paige's miss",
+      "description": "Rick sticks an 80-yard wedge after Paige's miss\n\nShow this to the friend who thinks 80 yards is a breeze.\nRick Shiels' 80-yard shot is a masterclass in spin and finesse, but can he recover from a disastrous start?\n\nRick Shiels Golf, UK PGA pro behind one of the biggest golf channels on YouTube, with course challenges, celebrity and pro matches, and plenty of banter.\n\nClip from \u201cRick Shiels Golf\u201d \u25b6 Full video on their channel.\n\n#golf #shorts #golftips #golffail #rickshielsgolf",
+      "creator": "Rick Shiels Golf",
+      "blurb": "Rick Shiels Golf, UK PGA pro behind one of the biggest golf channels on YouTube, with course challenges, celebrity and pro matches, and plenty of banter.",
+      "signal": "deep_mine",
+      "duration": 39,
+      "grade": 92,
+      "note": "DeepMine v3 shot: Paige hits a poor shot, then Rick hits an 80-yard wedge with a tracer. The ball lands near the 3ft mark and the pin. They celebrate and ride off in the cart. | vision shot 66 funny 35",
+      "source_url": "https://www.youtube.com/watch?v=OSuJcattPt8",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/OSuJcattPt8_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/OSuJcattPt8_m301.mp4",
+      "tiktok_sound": "TikTok sound: Vuelo de Jarana - Quack Quack Quaxie at -20 dB"
+    },
+    {
       "clip_id": "iYgTeqpZLDY_m301",
       "title": "Trent flushes a 5-iron to 10 feet, shot of the day",
       "description": "Trent flushes a 5-iron to 10 feet, shot of the day\n\nFore Play Golf (Barstool Sports) is Riggs, Trent, Frankie and crew, mixing pro and celebrity guest matches with amateur banter.\n\nClip from \u201cFore Play Golf\u201d \u25b6 Full video on their channel.\n\n#foreplaygolf #golf #shorts #golftips #golffail #golfclips",
@@ -743,68 +805,6 @@
       "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/yB7GqZOydoo_m301.mp4",
       "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/yB7GqZOydoo_m301.mp4",
       "tiktok_sound": "TikTok sound: Late Spring - Official Sound Studio at -20 dB"
-    },
-    {
-      "clip_id": "yB7GqZOydoo_m302",
-      "title": "Trent's putt hangs on the left edge, hole denies him",
-      "description": "Trent's putt hangs on the left edge, hole denies him\n\nFore Play Golf (Barstool Sports) is Riggs, Trent, Frankie and crew, mixing pro and celebrity guest matches with amateur banter.\n\nClip from \u201cFore Play Golf\u201d \u25b6 Full video on their channel.\n\n#foreplaygolf #golf #shorts #golffail #golflessons #golfdrives",
-      "creator": "Fore Play Golf",
-      "blurb": "Fore Play Golf (Barstool Sports) is Riggs, Trent, Frankie and crew, mixing pro and celebrity guest matches with amateur banter.",
-      "signal": "deep_mine",
-      "duration": 55,
-      "grade": 87,
-      "note": "DeepMine v3 funny: Trent putts on the green, the ball hangs on the left edge and won't drop. Friends say the hole denied him. A hole flyover follows. | vision shot 35 funny 55",
-      "source_url": "https://www.youtube.com/watch?v=yB7GqZOydoo",
-      "provenance": "repost: youtube.com",
-      "content_type": "comedy",
-      "type": "comedy",
-      "media_type": "video",
-      "check_manifest": {
-        "content_type": "comedy",
-        "order": [
-          "provenance",
-          "db_truth",
-          "asset_exists",
-          "brand_safety",
-          "pixel_format"
-        ],
-        "passed": true,
-        "checks": [
-          {
-            "check": "provenance",
-            "applicable": true,
-            "passed": true,
-            "reason": "known origin \u2014 repost: youtube.com (allowed)"
-          },
-          {
-            "check": "db_truth",
-            "applicable": true,
-            "passed": true,
-            "reason": "DB status='pending' confirmed live"
-          },
-          {
-            "check": "asset_exists",
-            "applicable": true,
-            "passed": true,
-            "reason": "asset present on disk"
-          },
-          {
-            "check": "brand_safety",
-            "applicable": true,
-            "passed": true,
-            "reason": "no brand-safety exclusion"
-          },
-          {
-            "check": "pixel_format",
-            "applicable": false,
-            "passed": null,
-            "reason": "not applicable for content_type=comedy"
-          }
-        ]
-      },
-      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/yB7GqZOydoo_m302.mp4",
-      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/yB7GqZOydoo_m302.mp4",
-      "tiktok_sound": "TikTok sound: Give - DJ BAI at -20 dB"
     }
   ]
 }
