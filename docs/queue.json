@@ -123,6 +123,136 @@
       "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/pga_20261206_02.mp4",
       "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/pga_20261206_02.mp4",
       "tiktok_sound": "TikTok sound: Acoustic Drizzle - Dandelion Dust"
+    },
+    {
+      "clip_id": "pga_20261210_01",
+      "title": "PGA TOUR Q-SCHOOL PRESENTED BY KORN FERRY \u2014 AFTER ROUND 1",
+      "description": "PGA Tour Q-School presented by Korn Ferry leaderboard. #golf #PGATour #clipjohnson",
+      "creator": "",
+      "blurb": "",
+      "signal": null,
+      "duration": 0,
+      "grade": 0,
+      "note": null,
+      "source_url": "https://www.espn.com/golf/leaderboard",
+      "provenance": "unknown source",
+      "content_type": "pga_motion_card",
+      "type": "pga_motion_card",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "pga_motion_card",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 source recorded"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=pga_motion_card"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/pga_20261210_01.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/pga_20261210_01.mp4",
+      "tiktok_sound": "TikTok sound: Phrygian Dunes - Sarah Fray",
+      "legal_flags": [
+        "third party logo or brand: 'presented by' next to pga: reads as a sponsorship or endorsement. Only keep it if that brand really has a deal with us, and then it also needs the FTC #ad/paid-partnership disclosure."
+      ]
+    },
+    {
+      "clip_id": "pga_20261210_02",
+      "title": "TRAVIS TRACE",
+      "description": "Travis Trace leads the PGA Tour Q-School presented by Korn Ferry after round 1. #golf #PGATour",
+      "creator": "",
+      "blurb": "",
+      "signal": null,
+      "duration": 0,
+      "grade": 0,
+      "note": null,
+      "source_url": "https://www.espn.com/golf/leaderboard",
+      "provenance": "unknown source",
+      "content_type": "pga_motion_card",
+      "type": "pga_motion_card",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "pga_motion_card",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 source recorded"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=pga_motion_card"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/pga_20261210_02.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/pga_20261210_02.mp4",
+      "tiktok_sound": "TikTok sound: Crash Queen - Jenny Wren Designs",
+      "legal_flags": [
+        "third party logo or brand: 'presented by' next to pga: reads as a sponsorship or endorsement. Only keep it if that brand really has a deal with us, and then it also needs the FTC #ad/paid-partnership disclosure."
+      ]
     }
   ]
 }
