@@ -125,6 +125,130 @@
       "tiktok_sound": "TikTok sound: seven deadly sins - DJ BAI at -20 dB"
     },
     {
+      "clip_id": "GY93nhWqJmw_m301",
+      "title": "Brad skinnies a 5-iron and gets roasted for it",
+      "description": "Brad skinnies a 5-iron and gets roasted for it\n\nBrad Dalke, a former University of Oklahoma golfer, posts record-chasing rounds, matches and golf challenges.\n\nClip from \u201cBrad Dalke\u201d \u25b6 Full video on their channel.\n\n#braddalke #golf #shorts #golffail #golfbet #golftattoo",
+      "creator": "Brad Dalke",
+      "blurb": "Brad Dalke, a former University of Oklahoma golfer, posts record-chasing rounds, matches and golf challenges.",
+      "signal": "deep_mine",
+      "duration": 42,
+      "grade": 92,
+      "note": "DeepMine v3 funny: Brad predicts a perfect 5-iron, then hits a skinny shot. Ruffles mocks it from the cart ('Dummy', 'Worst swing of the day') and gleefully analyzes the swing. | vision shot 25 funny 62",
+      "source_url": "https://www.youtube.com/watch?v=GY93nhWqJmw",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/GY93nhWqJmw_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/GY93nhWqJmw_m301.mp4",
+      "tiktok_sound": "TikTok sound: Countless - Official Sound Studio at -20 dB"
+    },
+    {
+      "clip_id": "oG54OHGNjtY_m301",
+      "title": "Friends hype a life-or-death putt, he misses and makes double",
+      "description": "Friends hype a life-or-death putt, he misses and makes double\n\nSam Heung Min Golf posts 2v2 matches, rematches and golf challenges with other YouTube golfers.\n\nClip from \u201cSam Heung Min Golf\u201d \u25b6 Full video on their channel.\n\n#samheungmingolf #golf #shorts #golffail #puttfail #golffails",
+      "creator": "Sam Heung Min Golf",
+      "blurb": "Sam Heung Min Golf posts 2v2 matches, rematches and golf challenges with other YouTube golfers.",
+      "signal": "deep_mine",
+      "duration": 53,
+      "grade": 92,
+      "note": "DeepMine v3 funny: Golfer is hyped as facing a 'life or death' putt, putts several times, nerves hit, he makes double bogey. Banter follows about the score. | vision shot 30 funny 55",
+      "source_url": "https://www.youtube.com/watch?v=oG54OHGNjtY",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/oG54OHGNjtY_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/oG54OHGNjtY_m301.mp4",
+      "tiktok_sound": "TikTok sound: Phrygian Dunes - Sarah Fray at -20 dB"
+    },
+    {
       "clip_id": "pga_20261213_01",
       "title": "PGA TOUR Q-SCHOOL PRESENTED BY KORN FERRY \u2014 FINAL",
       "description": "PGA Tour Q-School presented by Korn Ferry leaderboard. #golf #PGATour #clipjohnson",
