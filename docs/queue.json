@@ -125,6 +125,68 @@
       "tiktok_sound": "TikTok sound: seven deadly sins - DJ BAI at -20 dB"
     },
     {
+      "clip_id": "DM9xrtWt6Mc_m301",
+      "title": "Big John flies a 260-yard shot over water downwind",
+      "description": "Big John flies a 260-yard shot over water downwind\n\nBob Does Sports is the comedy-golf crew (Bobby, Fat Perez & co.) known for big-personality scrambles, trick shots and on-course antics.\n\nClip from \u201cBob Does Sports\u201d \u25b6 Full video on their channel.\n\n#bobdoessports #golf #shorts #reels #funny",
+      "creator": "Bob Does Sports",
+      "blurb": "Bob Does Sports is the comedy-golf crew (Bobby, Fat Perez & co.) known for big-personality scrambles, trick shots and on-course antics.",
+      "signal": "deep_mine",
+      "duration": 42,
+      "grade": 95,
+      "note": "DeepMine v3 shot: Big John hits a 260-yard shot over water. The ball is only seen as a tiny dot on the green, and the clip then moves to cart chatter and banter about the shot. | vision shot 55 funny 35",
+      "source_url": "https://www.youtube.com/watch?v=DM9xrtWt6Mc",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/DM9xrtWt6Mc_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/DM9xrtWt6Mc_m301.mp4",
+      "tiktok_sound": "TikTok sound: Vuelo de Jarana - Quack Quack Quaxie at -20 dB"
+    },
+    {
       "clip_id": "GY93nhWqJmw_m301",
       "title": "Brad skinnies a 5-iron and gets roasted for it",
       "description": "Brad skinnies a 5-iron and gets roasted for it\n\nBrad Dalke, a former University of Oklahoma golfer, posts record-chasing rounds, matches and golf challenges.\n\nClip from \u201cBrad Dalke\u201d \u25b6 Full video on their channel.\n\n#braddalke #golf #shorts #golffail #golfbet #golftattoo",
