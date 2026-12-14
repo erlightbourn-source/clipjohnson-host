@@ -1,6 +1,130 @@
 {
   "clips": [
     {
+      "clip_id": "6GWg4B4lTlA_m301",
+      "title": "Bruce hooks a low shot from behind a tree, mates doubt him",
+      "description": "Bruce hooks a low shot from behind a tree, mates doubt him\n\nThe Lads post golf matches, record attempts and challenges, often with tour pros like Jason Day and Min Woo Lee.\n\nClip from \u201cThe Lads\u201d \u25b6 Full video on their channel.\n\n#thelads #golf #shorts #golffail #golftips #ryanneruffels",
+      "creator": "The Lads",
+      "blurb": "The Lads post golf matches, record attempts and challenges, often with tour pros like Jason Day and Min Woo Lee.",
+      "signal": "deep_mine",
+      "duration": 33,
+      "grade": 92,
+      "note": "DeepMine v3 shot: Golfer hooks a low shot from behind a tree with a tracer. The ball isn't followed to its landing, and teammates praise it as a great mis-hit. | vision shot 55 funny 38",
+      "source_url": "https://www.youtube.com/watch?v=6GWg4B4lTlA",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/6GWg4B4lTlA_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/6GWg4B4lTlA_m301.mp4",
+      "tiktok_sound": "TikTok sound: Digital Horizon - Blinking Frog Blast at -20 dB"
+    },
+    {
+      "clip_id": "BBceLyvB1GU_m301",
+      "title": "Putt lips out, runs past, rolls back, still stays out",
+      "description": "Putt lips out, runs past, rolls back, still stays out\n\nSam Heung Min Golf posts 2v2 matches, rematches and golf challenges with other YouTube golfers.\n\nClip from \u201cSam Heung Min Golf\u201d \u25b6 Full video on their channel.\n\n#samheungmingolf #golf #shorts #golftips #golffail",
+      "creator": "Sam Heung Min Golf",
+      "blurb": "Sam Heung Min Golf posts 2v2 matches, rematches and golf challenges with other YouTube golfers.",
+      "signal": "deep_mine",
+      "duration": 46,
+      "grade": 82,
+      "note": "DeepMine v3 funny: A 10-foot putt lips out and the ball sits at the hole edge. The players inspect it and joke, then walk on. Speech says it went past, rolled back and still didn't drop. | vision shot 40 funny 55",
+      "source_url": "https://www.youtube.com/watch?v=BBceLyvB1GU",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/BBceLyvB1GU_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/BBceLyvB1GU_m301.mp4",
+      "tiktok_sound": "TikTok sound: seven deadly sins - DJ BAI at -20 dB"
+    },
+    {
       "clip_id": "pga_20261213_01",
       "title": "PGA TOUR Q-SCHOOL PRESENTED BY KORN FERRY \u2014 FINAL",
       "description": "PGA Tour Q-School presented by Korn Ferry leaderboard. #golf #PGATour #clipjohnson",
