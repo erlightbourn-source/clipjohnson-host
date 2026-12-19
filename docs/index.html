@@ -13,13 +13,22 @@
 const p = new URLSearchParams(location.search);
 const code = p.get('code'), err = p.get('error');
 const out = document.getElementById('out');
+// Query values are attacker-controlled: build nodes and set textContent, never innerHTML.
+function add(tag, text) {
+  const el = document.createElement(tag);
+  el.textContent = text;
+  out.appendChild(el);
+  return el;
+}
 if (code) {
-  out.innerHTML = '<h2>✅ Authorization code received</h2>'
-    + '<p>Copy this entire URL and paste it back to Claude:</p>'
-    + '<textarea style="width:100%;height:90px;font-size:14px;padding:8px" onclick="this.select()">'
-    + location.href + '</textarea>';
+  add('h2', '✅ Authorization code received');
+  add('p', 'Copy this entire URL and paste it back to Claude:');
+  const box = add('textarea', location.href);
+  box.style.cssText = 'width:100%;height:90px;font-size:14px;padding:8px';
+  box.addEventListener('click', () => box.select());
 } else if (err) {
-  out.innerHTML = '<h2>⚠ ' + err + '</h2><p>' + (p.get('error_description')||'') + '</p>';
+  add('h2', '⚠ ' + err);
+  add('p', p.get('error_description') || '');
 }
 </script>
 </body>
