@@ -1,3 +1,128 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "clip_id": "6S7M1GjQqXQ_m301",
+      "title": "Calls the eagle putt, then drains it in an elimination round",
+      "description": "Calls the eagle putt, then drains it in an elimination round\n\nSend this to the guy in your foursome who thinks 3-putting is a good idea.\nThis golfer thinks a 3-putt is an Eagle, and he's not wrong about the last one.\n\nTaco Golf: rules-game chaos like '9 Holes, 9 Different Rules' and bogey punishments, with frequent creator collabs.\n\nClip from \u201cTaco Golf\u201d \u25b6 Full video on their channel.\n\n#tacogolf #golf #shorts #golffail #golftips #golfing",
+      "creator": "Taco Golf",
+      "blurb": "Taco Golf: rules-game chaos like '9 Holes, 9 Different Rules' and bogey punishments, with frequent creator collabs.",
+      "signal": "deep_mine",
+      "duration": 25,
+      "grade": 92,
+      "note": "DeepMine v3 shot: Golfer putts for eagle, then retrieves ball from the cup; \"Good three\" is heard. Ends with a seated indoor interview, \"Finally, Eagle baby.\" | vision shot 72 funny 28",
+      "source_url": "https://www.youtube.com/watch?v=6S7M1GjQqXQ",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/6S7M1GjQqXQ_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/6S7M1GjQqXQ_m301.mp4",
+      "tiktok_sound": "TikTok sound: 7 years to come - DJ BAI at -20 dB"
+    },
+    {
+      "clip_id": "lwQ4dbEHC-Y_m301",
+      "title": "Bad approach, a club toss, then he pleads with the ref",
+      "description": "Bad approach, a club toss, then he pleads with the ref\n\nTaco Golf impersonates Tommy Fleetwood, but gets penalized for a swear word and a wrong swing\n\nTaco Golf: rules-game chaos like '9 Holes, 9 Different Rules' and bogey punishments, with frequent creator collabs.\n\nClip from \u201cTaco Golf\u201d \u25b6 Full video on their channel.\n\n#tacogolf #golf #shorts #golffail #impersonation #golfswear",
+      "creator": "Taco Golf",
+      "blurb": "Taco Golf: rules-game chaos like '9 Holes, 9 Different Rules' and bogey punishments, with frequent creator collabs.",
+      "signal": "deep_mine",
+      "duration": 23,
+      "grade": 85,
+      "note": "DeepMine v3 funny: Golfer hits an approach with shot tracer and curses. A whistle-holding referee penalises the swearing and club throw; golfer pleads face to face. | vision shot 30 funny 58",
+      "source_url": "https://www.youtube.com/watch?v=lwQ4dbEHC-Y",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/lwQ4dbEHC-Y_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/lwQ4dbEHC-Y_m301.mp4",
+      "tiktok_sound": "TikTok sound: Triumph of the Fallen - June Bug News at -20 dB"
+    }
+  ]
 }
