@@ -1,6 +1,68 @@
 {
   "clips": [
     {
+      "clip_id": "55xXQCrzCjk_m304",
+      "title": "John Daly bombs it over the bunker and taunts Earthlings",
+      "description": "John Daly bombs it over the bunker and taunts Earthlings\n\nShow this to the friend who thinks they can take down the old man.\nGrant Horvat's epic swing and hilarious reaction to John Daly's shot\n\nGrant Horvat Golf, pro-level matches and challenges against tour players and creators from one of YouTube golf's biggest names.\n\nClip from \u201cGrant Horvat Golf\u201d \u25b6 Full video on their channel.\n\n#granthorvatgolf #golf #golffail #granthorvat #golffailson #golflife",
+      "creator": "Grant Horvat Golf",
+      "blurb": "Grant Horvat Golf, pro-level matches and challenges against tour players and creators from one of YouTube golf's biggest names.",
+      "signal": "deep_mine",
+      "duration": 18,
+      "grade": 92,
+      "note": "DeepMine v3 shot: John Daly drives over a bunker, taunts 'Earthlings', says the swing hurt; the next golfer tees off amid chatter. | vision shot 66 funny 57",
+      "source_url": "https://www.youtube.com/watch?v=55xXQCrzCjk",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/55xXQCrzCjk_m304.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/55xXQCrzCjk_m304.mp4",
+      "tiktok_sound": "TikTok sound: Moonlit Allegro - Lazy Laundry Day at -20 dB"
+    },
+    {
       "clip_id": "6S7M1GjQqXQ_m301",
       "title": "Calls the eagle putt, then drains it in an elimination round",
       "description": "Calls the eagle putt, then drains it in an elimination round\n\nSend this to the guy in your foursome who thinks 3-putting is a good idea.\nThis golfer thinks a 3-putt is an Eagle, and he's not wrong about the last one.\n\nTaco Golf: rules-game chaos like '9 Holes, 9 Different Rules' and bogey punishments, with frequent creator collabs.\n\nClip from \u201cTaco Golf\u201d \u25b6 Full video on their channel.\n\n#tacogolf #golf #shorts #golffail #golftips #golfing",
@@ -63,6 +125,254 @@
       "tiktok_sound": "TikTok sound: 7 years to come - DJ BAI at -20 dB"
     },
     {
+      "clip_id": "7ulYw2udO8I_m301",
+      "title": "Sergio rolls in a 35-foot eagle putt to get to 13 under",
+      "description": "Sergio rolls in a 35-foot eagle putt to get to 13 under\n\nBrad Dalke and Sergio Garcia's ridiculous shot attempt that left him scooted backwards\n\nBrad Dalke, a former University of Oklahoma golfer, posts record-chasing rounds, matches and golf challenges.\n\nClip from \u201cBrad Dalke\u201d \u25b6 Full video on their channel.\n\n#golf #shorts #golffail #golfmishap #sergiogarcia #braddalke",
+      "creator": "Brad Dalke",
+      "blurb": "Brad Dalke, a former University of Oklahoma golfer, posts record-chasing rounds, matches and golf challenges.",
+      "signal": "deep_mine",
+      "duration": 14,
+      "grade": 92,
+      "note": "DeepMine v3 shot: Sergio's long putt, score jumps -11 to -13; partner holds flag, players celebrate, retrieve ball, walk off chatting. | vision shot 79 funny 18",
+      "source_url": "https://www.youtube.com/watch?v=7ulYw2udO8I",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/7ulYw2udO8I_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/7ulYw2udO8I_m301.mp4",
+      "tiktok_sound": "TikTok sound: Glitz in the Mix - Gus the Gadgeteer at -20 dB"
+    },
+    {
+      "clip_id": "EfcQzRx_sH8_m301",
+      "title": "Brad drains a must-make putt and goes wild",
+      "description": "Brad drains a must-make putt and goes wild\n\nGrant Horvat Golf, pro-level matches and challenges against tour players and creators from one of YouTube golf's biggest names.\n\nClip from \u201cGrant Horvat Golf\u201d \u25b6 Full video on their channel.\n\n#granthorvatgolf #golf #shorts #golffail #braddalke #golfrecord",
+      "creator": "Grant Horvat Golf",
+      "blurb": "Grant Horvat Golf, pro-level matches and challenges against tour players and creators from one of YouTube golf's biggest names.",
+      "signal": "deep_mine",
+      "duration": 18,
+      "grade": 92,
+      "note": "DeepMine v3 shot: Brad putts in dim light, the ball rolls and is picked from the cup. Grant and Brad celebrate, and Grant says 'that's massive, I thought that missed.' | vision shot 72 funny 30",
+      "source_url": "https://www.youtube.com/watch?v=EfcQzRx_sH8",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/EfcQzRx_sH8_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/EfcQzRx_sH8_m301.mp4",
+      "tiktok_sound": "TikTok sound: Digital Horizon - Blinking Frog Blast at -20 dB"
+    },
+    {
+      "clip_id": "Hi16hVQvrcc_m301",
+      "title": "Strokes the putt on a par five, pulls out an eagle",
+      "description": "Strokes the putt on a par five, pulls out an eagle\n\nShow this to the friend who just won two eagles in a row.\nTaco Golf's eagles are getting weirdly repetitive.\n\nTaco Golf: rules-game chaos like '9 Holes, 9 Different Rules' and bogey punishments, with frequent creator collabs.\n\nClip from \u201cTaco Golf\u201d \u25b6 Full video on their channel.\n\n#tacogolf #golf #shorts #golfclips #golfcomedy #golfeagle",
+      "creator": "Taco Golf",
+      "blurb": "Taco Golf: rules-game chaos like '9 Holes, 9 Different Rules' and bogey punishments, with frequent creator collabs.",
+      "signal": "deep_mine",
+      "duration": 16,
+      "grade": 92,
+      "note": "DeepMine v3 shot: Golfer reads and strokes a putt; cut to him bending to retrieve a ball from the cup, announcing \"It's Eagle.\" | vision shot 66 funny 22",
+      "source_url": "https://www.youtube.com/watch?v=Hi16hVQvrcc",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/Hi16hVQvrcc_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/Hi16hVQvrcc_m301.mp4",
+      "tiktok_sound": "TikTok sound: Black Fang - Cable Snip at -20 dB"
+    },
+    {
+      "clip_id": "UFkOsSMOcx4_m301",
+      "title": "Long putt drops for a surprise birdie, partners erupt",
+      "description": "Long putt drops for a surprise birdie, partners erupt\n\nTaco Golf's hilarious reaction to a disastrous shot in Japan\n\nTaco Golf: rules-game chaos like '9 Holes, 9 Different Rules' and bogey punishments, with frequent creator collabs.\n\nClip from \u201cTaco Golf\u201d \u25b6 Full video on their channel.\n\n#tacogolf #golf #shorts #golffail #japan #golftips",
+      "creator": "Taco Golf",
+      "blurb": "Taco Golf: rules-game chaos like '9 Holes, 9 Different Rules' and bogey punishments, with frequent creator collabs.",
+      "signal": "deep_mine",
+      "duration": 17,
+      "grade": 85,
+      "note": "DeepMine v3 shot: Golfer reads and strikes a long putt; ball rolls toward the hole; he and partner celebrate excitedly, then opponents prepare to putt. | vision shot 68 funny 35",
+      "source_url": "https://www.youtube.com/watch?v=UFkOsSMOcx4",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/UFkOsSMOcx4_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/UFkOsSMOcx4_m301.mp4",
+      "tiktok_sound": "TikTok sound: Leafy Teaching - DJ BAI at -20 dB"
+    },
+    {
       "clip_id": "lwQ4dbEHC-Y_m301",
       "title": "Bad approach, a club toss, then he pleads with the ref",
       "description": "Bad approach, a club toss, then he pleads with the ref\n\nTaco Golf impersonates Tommy Fleetwood, but gets penalized for a swear word and a wrong swing\n\nTaco Golf: rules-game chaos like '9 Holes, 9 Different Rules' and bogey punishments, with frequent creator collabs.\n\nClip from \u201cTaco Golf\u201d \u25b6 Full video on their channel.\n\n#tacogolf #golf #shorts #golffail #impersonation #golfswear",
@@ -123,6 +433,192 @@
       "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/lwQ4dbEHC-Y_m301.mp4",
       "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/lwQ4dbEHC-Y_m301.mp4",
       "tiktok_sound": "TikTok sound: Triumph of the Fallen - June Bug News at -20 dB"
+    },
+    {
+      "clip_id": "oq201b6eM7k_m302",
+      "title": "181-yard seven iron falls short, Grant roasts himself",
+      "description": "181-yard seven iron falls short, Grant roasts himself\n\nShow this to the friend who thinks 7 irons are invincible.\nGrant Horvat's brutal honesty after a disastrous shot at the World's Tightest Golf Course\n\nGrant Horvat Golf, pro-level matches and challenges against tour players and creators from one of YouTube golf's biggest names.\n\nClip from \u201cGrant Horvat Golf\u201d \u25b6 Full video on their channel.\n\n#granthorvatgolf #golf #shorts #golffail #golfhumor #golfreactions",
+      "creator": "Grant Horvat Golf",
+      "blurb": "Grant Horvat Golf, pro-level matches and challenges against tour players and creators from one of YouTube golf's biggest names.",
+      "signal": "deep_mine",
+      "duration": 15,
+      "grade": 87,
+      "note": "DeepMine v3 funny: Grant hits a tee shot into a green with a bunker. A tracer shows it coming up short. He jokes it was a seven iron that came off like a nine iron. His partner laughs. | vision shot 42 funny 58",
+      "source_url": "https://www.youtube.com/watch?v=oq201b6eM7k",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/oq201b6eM7k_m302.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/oq201b6eM7k_m302.mp4",
+      "tiktok_sound": "TikTok sound: Jingle Bells - Official Sound Studio at -20 dB"
+    },
+    {
+      "clip_id": "siNhyP_KclQ_m301",
+      "title": "Playoff ends when his ball turns out to be a Titleist",
+      "description": "Playoff ends when his ball turns out to be a Titleist\n\nA golfer mistakenly hits a Titleist, leading to a frantic call of 'Wrong ball!' and a hilarious exchange.\n\nInternet Invitational is Barstool's creator-golf tournament, where YouTube golfers play team matches for prize money.\n\nClip from \u201cInternet Invitational\u201d \u25b6 Full video on their channel.\n\n#internetinvitational #golf #shorts #golffail #golfingmishaps #golfmistakes",
+      "creator": "Internet Invitational",
+      "blurb": "Internet Invitational is Barstool's creator-golf tournament, where YouTube golfers play team matches for prize money.",
+      "signal": "deep_mine",
+      "duration": 18,
+      "grade": 92,
+      "note": "DeepMine v3 funny: Golfer inspects his ball, finds it's a Titleist rather than his Triple Track; wrong ball announced, onlookers react, someone says call it. | vision shot 15 funny 58",
+      "source_url": "https://www.youtube.com/watch?v=siNhyP_KclQ",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/siNhyP_KclQ_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/siNhyP_KclQ_m301.mp4",
+      "tiktok_sound": "TikTok sound: Storm's Crest - Rhythm Pants at -20 dB"
+    },
+    {
+      "clip_id": "stoW_8NXdFw_m303",
+      "title": "Grant roots against Bob, then Bob thins his nine wood",
+      "description": "Grant roots against Bob, then Bob thins his nine wood\n\nSend this to the guy in your foursome who needs to work on his short game.\nGrant Horvat surprisingly roots against Bob in a 4-man scramble, and it's a weird feeling.\n\nGrant Horvat Golf, pro-level matches and challenges against tour players and creators from one of YouTube golf's biggest names.\n\nClip from \u201cGrant Horvat Golf\u201d \u25b6 Full video on their channel.\n\n#granthorvatgolf #golf #shorts #golftips #golffail #scramble",
+      "creator": "Grant Horvat Golf",
+      "blurb": "Grant Horvat Golf, pro-level matches and challenges against tour players and creators from one of YouTube golf's biggest names.",
+      "signal": "deep_mine",
+      "duration": 18,
+      "grade": 92,
+      "note": "DeepMine v3 funny: Bob hits a nine wood that he thins, with the shot tracer visible. Grant, riding in the cart, says he's rooting against Bob for the first time. Bob agrees it's fair. | vision shot 25 funny 62",
+      "source_url": "https://www.youtube.com/watch?v=stoW_8NXdFw",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/stoW_8NXdFw_m303.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/stoW_8NXdFw_m303.mp4",
+      "tiktok_sound": "TikTok sound: Sunrise - Official Sound Studio at -20 dB"
     }
   ]
 }
