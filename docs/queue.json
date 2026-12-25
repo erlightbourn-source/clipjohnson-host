@@ -1,3 +1,500 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "clip_id": "-GBgmnNbxmk_m302",
+      "title": "From a brutal lie across the path, the slope does the rest",
+      "description": "From a brutal lie across the path, the slope does the rest\n\nMicah Morris just hit a golf ball into an immovable man-made object, and we're left wondering what's next.\n\nMicah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.\n\nClip from \u201cMicah Morris\u201d \u25b6 Full video on their channel.\n\n#micahmorris #golf #shorts #golffail #golftips #golfingfail",
+      "creator": "Micah Morris",
+      "blurb": "Micah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.",
+      "signal": "deep_mine",
+      "duration": 15,
+      "grade": 93,
+      "note": "DeepMine v3 shot: Golfer plays from a rough spot across a path; ball rides the green's slope, group calls it unreal, then discusses another player's relief. | vision shot 74 funny 15",
+      "source_url": "https://www.youtube.com/watch?v=-GBgmnNbxmk",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/-GBgmnNbxmk_m302.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/-GBgmnNbxmk_m302.mp4",
+      "tiktok_sound": "TikTok sound: 7 years to come - DJ BAI at -20 dB"
+    },
+    {
+      "clip_id": "8clwN2j7qn4_m301",
+      "title": "Huge drive over water lands right beside the pin",
+      "description": "Huge drive over water lands right beside the pin\n\nThis one's for the guy who thinks he's a better golfer than you.\nGrant Horvat hits an impressive shot, but is it going to pay off?\n\nMicah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.\n\nClip from \u201cMicah Morris\u201d \u25b6 Full video on their channel.\n\n#micahmorris #golf #shorts #golfclips #golffail #golfing",
+      "creator": "Micah Morris",
+      "blurb": "Micah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.",
+      "signal": "deep_mine",
+      "duration": 18,
+      "grade": 92,
+      "note": "DeepMine v3 shot: Drive over water with tracer toward a green; camera zooms in; players praise it, confirm it's next to the pin; golfer walks off. | vision shot 76 funny 18",
+      "source_url": "https://www.youtube.com/watch?v=8clwN2j7qn4",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/8clwN2j7qn4_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/8clwN2j7qn4_m301.mp4",
+      "tiktok_sound": "TikTok sound: soothing - DJ BAI at -20 dB"
+    },
+    {
+      "clip_id": "HnzjCvr7nIM_m301",
+      "title": "George drops the eagle putt and his team erupts",
+      "description": "George drops the eagle putt and his team erupts\n\nThis one's for the guy who thinks they can cook their way to better golf.\nGrant Horvat's advice on kitchen efficiency doesn't translate to golf, as he struggles with a downhill shot.\n\nGrant Horvat Golf, pro-level matches and challenges against tour players and creators from one of YouTube golf's biggest names.\n\nClip from \u201cGrant Horvat Golf\u201d \u25b6 Full video on their channel.\n\n#granthorvatgolf #golf #golfclips #golftips #golffails #golfschool",
+      "creator": "Grant Horvat Golf",
+      "blurb": "Grant Horvat Golf, pro-level matches and challenges against tour players and creators from one of YouTube golf's biggest names.",
+      "signal": "deep_mine",
+      "duration": 18,
+      "grade": 87,
+      "note": "DeepMine v3 shot: George putts on the green; someone shouts \"Yes, George\" and \"Great Eagle,\" then teammates shake hands and celebrate by the flag. | vision shot 71 funny 15",
+      "source_url": "https://www.youtube.com/watch?v=HnzjCvr7nIM",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/HnzjCvr7nIM_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/HnzjCvr7nIM_m301.mp4",
+      "tiktok_sound": "TikTok sound: Jingle Bells - Official Sound Studio at -20 dB"
+    },
+    {
+      "clip_id": "QV990pxBXIk_m301",
+      "title": "Drives a par 4, drops the eagle putt, the group erupts",
+      "description": "Drives a par 4, drops the eagle putt, the group erupts\n\nBig Wedge tries a BIG WEDGE ROUGH SHOT and it's a total meltdown\n\nBig Wedge Golf, UK comedy-golf channel known for challenge formats and on-course banter.\n\nClip from \u201cBig Wedge Golf\u201d \u25b6 Full video on their channel.\n\n#bigwedgegolf #golf #shorts #golfchallenge #golffail #golftips",
+      "creator": "Big Wedge Golf",
+      "blurb": "Big Wedge Golf, UK comedy-golf channel known for challenge formats and on-course banter.",
+      "signal": "deep_mine",
+      "duration": 15,
+      "grade": 87,
+      "note": "DeepMine v3 shot: Golfer putts for eagle amid \"go on\" calls; EAGLE graphic appears, group runs, hugs, raises arms; \"Wow, that was insane.\" | vision shot 83 funny 18",
+      "source_url": "https://www.youtube.com/watch?v=QV990pxBXIk",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/QV990pxBXIk_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/QV990pxBXIk_m301.mp4",
+      "tiktok_sound": "TikTok sound: Sunrise - Official Sound Studio at -20 dB"
+    },
+    {
+      "clip_id": "X5xKlfJ1nDg_m301",
+      "title": "Looking dead, he holes the putt to finish the up-and-down",
+      "description": "Looking dead, he holes the putt to finish the up-and-down\n\nYour buddy who thinks he can sink a 50 footer needs to see this.\nHe's betting on the outcome of his up and down, and it's a win, but only because he misses the hole\n\nBig Wedge Golf, UK comedy-golf channel known for challenge formats and on-course banter.\n\nClip from \u201cBig Wedge Golf\u201d \u25b6 Full video on their channel.\n\n#bigwedgegolf #golf #shorts #golffail #betting #golfingfail",
+      "creator": "Big Wedge Golf",
+      "blurb": "Big Wedge Golf, UK comedy-golf channel known for challenge formats and on-course banter.",
+      "signal": "deep_mine",
+      "duration": 18,
+      "grade": 92,
+      "note": "DeepMine v3 shot: Golfer says it's an insane up-and-down if holed, putts, celebrates with 'Yes!', then players praise the save. | vision shot 76 funny 28",
+      "source_url": "https://www.youtube.com/watch?v=X5xKlfJ1nDg",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/X5xKlfJ1nDg_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/X5xKlfJ1nDg_m301.mp4",
+      "tiktok_sound": "TikTok sound: Future - Official Sound Studio at -20 dB"
+    },
+    {
+      "clip_id": "X5xKlfJ1nDg_m302",
+      "title": "Best drive he's ever seen on this hole, straight onto the green",
+      "description": "Best drive he's ever seen on this hole, straight onto the green\n\nBig Wedge Golf, UK comedy-golf channel known for challenge formats and on-course banter.\n\nClip from \u201cBig Wedge Golf\u201d \u25b6 Full video on their channel.\n\n#bigwedgegolf #golf #shorts #golfclips #golftips #golffail",
+      "creator": "Big Wedge Golf",
+      "blurb": "Big Wedge Golf, UK comedy-golf channel known for challenge formats and on-course banter.",
+      "signal": "deep_mine",
+      "duration": 16,
+      "grade": 87,
+      "note": "DeepMine v3 shot: Tee shot traced on a par 4, ball rolls on the green; group praises it, then one jokingly asks him to ease off. | vision shot 72 funny 32",
+      "source_url": "https://www.youtube.com/watch?v=X5xKlfJ1nDg",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/X5xKlfJ1nDg_m302.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/X5xKlfJ1nDg_m302.mp4",
+      "tiktok_sound": "TikTok sound: Quick Slice - Muspace Lofi at -20 dB"
+    },
+    {
+      "clip_id": "iZVlO7cE0nk_m303",
+      "title": "He swings in the palm bushes and the ball never moves",
+      "description": "He swings in the palm bushes and the ball never moves\n\nGrant Horvat Golf, pro-level matches and challenges against tour players and creators from one of YouTube golf's biggest names.\n\nClip from \u201cGrant Horvat Golf\u201d \u25b6 Full video on their channel.\n\n#granthorvatgolf #golf #shorts #golffail #altshot",
+      "creator": "Grant Horvat Golf",
+      "blurb": "Grant Horvat Golf, pro-level matches and challenges against tour players and creators from one of YouTube golf's biggest names.",
+      "signal": "deep_mine",
+      "duration": 14,
+      "grade": 92,
+      "note": "DeepMine v3 funny: Bob swings in palm bushes and the ball doesn't move; teammates in a cart react in disbelief, repeating \"it didn't move.\" | vision shot 15 funny 71",
+      "source_url": "https://www.youtube.com/watch?v=iZVlO7cE0nk",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/iZVlO7cE0nk_m303.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/iZVlO7cE0nk_m303.mp4",
+      "tiktok_sound": "TikTok sound: Jedag Jedug Malam - Droplet Drone at -20 dB"
+    },
+    {
+      "clip_id": "iZVlO7cE0nk_m302",
+      "title": "Swings out of the bushes, then his teammates erupt",
+      "description": "Swings out of the bushes, then his teammates erupt\n\nSend this to the guy in your foursome who thinks he's a better shot than Grant.\nGrant hits an unbelievable alt shot in the 3v3 finale, but will his teammates be able to keep up?\n\nGrant Horvat Golf, pro-level matches and challenges against tour players and creators from one of YouTube golf's biggest names.\n\nClip from \u201cGrant Horvat Golf\u201d \u25b6 Full video on their channel.\n\n#golf #altshot #golfshorts #golfcomedy #granthorvatgolf",
+      "creator": "Grant Horvat Golf",
+      "blurb": "Grant Horvat Golf, pro-level matches and challenges against tour players and creators from one of YouTube golf's biggest names.",
+      "signal": "deep_mine",
+      "duration": 16,
+      "grade": 92,
+      "note": "DeepMine v3 shot: Golfer swings from dense bushes on sand; tracer arcs toward the green; he raises his arms as teammates high-five and shout \"What a shot.\" | vision shot 80 funny 22",
+      "source_url": "https://www.youtube.com/watch?v=iZVlO7cE0nk",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/iZVlO7cE0nk_m302.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/iZVlO7cE0nk_m302.mp4",
+      "tiktok_sound": "TikTok sound: Black Fang - Cable Snip at -20 dB"
+    }
+  ]
 }
