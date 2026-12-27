@@ -1,3 +1,872 @@
 {
-  "clips": []
+  "clips": [
+    {
+      "clip_id": "-DnIzKa79Q4_m302",
+      "title": "Tee shot flies straight, thrown club nearly passes it",
+      "description": "Tee shot flies straight, thrown club nearly passes it\n\nThe golfer's frustration is relatable after a beautiful throw, but a missed opportunity\n\nBig Wedge Golf, UK comedy-golf channel known for challenge formats and on-course banter.\n\nClip from \u201cBig Wedge Golf\u201d \u25b6 Full video on their channel.\n\n#bigwedgegolf #golf #shorts #golffail #golftips #golfrage",
+      "creator": "Big Wedge Golf",
+      "blurb": "Big Wedge Golf, UK comedy-golf channel known for challenge formats and on-course banter.",
+      "signal": "deep_mine",
+      "duration": 18,
+      "grade": 87,
+      "note": "DeepMine v3 funny: Tee shot with drawn tracer; playing partner doubles over laughing, joking the thrown club almost outflew the ball, then chat continues. | vision shot 25 funny 60",
+      "source_url": "https://www.youtube.com/watch?v=-DnIzKa79Q4",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/-DnIzKa79Q4_m302.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/-DnIzKa79Q4_m302.mp4",
+      "tiktok_sound": "TikTok sound: Jingle Bells - Official Sound Studio at -20 dB"
+    },
+    {
+      "clip_id": "-DnIzKa79Q4_m301",
+      "title": "Told to aim at them, Harry clips a tree and nearly hits one",
+      "description": "Told to aim at them, Harry clips a tree and nearly hits one\n\nThe golfer's confidence in his shot is shattered after his ball goes into the trees.\n\nBig Wedge Golf, UK comedy-golf channel known for challenge formats and on-course banter.\n\nClip from \u201cBig Wedge Golf\u201d \u25b6 Full video on their channel.\n\n#bigwedgegolf #golf #shorts #golffail #golfhumor #golfmistakes",
+      "creator": "Big Wedge Golf",
+      "blurb": "Big Wedge Golf, UK comedy-golf channel known for challenge formats and on-course banter.",
+      "signal": "deep_mine",
+      "duration": 18,
+      "grade": 92,
+      "note": "DeepMine v3 shot: Harry drives with tracer; ball hits a tree and lands near a golfer by his trolley; players apologise and banter. | vision shot 58 funny 63",
+      "source_url": "https://www.youtube.com/watch?v=-DnIzKa79Q4",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/-DnIzKa79Q4_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/-DnIzKa79Q4_m301.mp4",
+      "tiktok_sound": "TikTok sound: Sunrise - Official Sound Studio at -20 dB"
+    },
+    {
+      "clip_id": "-DnIzKa79Q4_m303",
+      "title": "Skims a three-wood, then sends the club flying high",
+      "description": "Skims a three-wood, then sends the club flying high\n\nHe tries to crush a 75-yard shot, but ends up skimming it at the golfer's feet. Will he ever live this down?\n\nBig Wedge Golf, UK comedy-golf channel known for challenge formats and on-course banter.\n\nClip from \u201cBig Wedge Golf\u201d \u25b6 Full video on their channel.\n\n#bigwedgegolf #golf #golffails #golfshorts #golftips #golfrage",
+      "creator": "Big Wedge Golf",
+      "blurb": "Big Wedge Golf, UK comedy-golf channel known for challenge formats and on-course banter.",
+      "signal": "deep_mine",
+      "duration": 18,
+      "grade": 92,
+      "note": "DeepMine v3 funny: Golfer skims a fairway wood, hurls the club high; tracer follows it. A partner laughs hysterically while the thrower berates himself. | vision shot 18 funny 80",
+      "source_url": "https://www.youtube.com/watch?v=-DnIzKa79Q4",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/-DnIzKa79Q4_m303.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/-DnIzKa79Q4_m303.mp4",
+      "tiktok_sound": "TikTok sound: Future - Official Sound Studio at -20 dB"
+    },
+    {
+      "clip_id": "6eaybATVSc4_m301",
+      "title": "He thinks he blocked it, then the 40-foot eagle drops",
+      "description": "He thinks he blocked it, then the 40-foot eagle drops\n\nShow this to the friend who thinks they can block a shot.\nRyan Ruffles thought he blocked his ball, but it somehow ended up in a weird spot, and now Micah Morris is loving it.\n\nMicah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.\n\nClip from \u201cMicah Morris\u201d \u25b6 Full video on their channel.\n\n#micahmorris #golf #shorts #golffail #golfhumor #golfmistakes",
+      "creator": "Micah Morris",
+      "blurb": "Micah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.",
+      "signal": "deep_mine",
+      "duration": 16,
+      "grade": 92,
+      "note": "DeepMine v3 shot: Golfer watches his putt on the green, scoreboard jumps -7 to -9, then he walks and explains he thought he'd blocked it. | vision shot 72 funny 28",
+      "source_url": "https://www.youtube.com/watch?v=6eaybATVSc4",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/6eaybATVSc4_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/6eaybATVSc4_m301.mp4",
+      "tiktok_sound": "TikTok sound: Quick Slice - Muspace Lofi at -20 dB"
+    },
+    {
+      "clip_id": "7tx1TGqx4y8_m301",
+      "title": "Calls it 12 feet from 220, then duffs it and rages",
+      "description": "Calls it 12 feet from 220, then duffs it and rages\n\nCalix just made a huge bet on the outcome of this challenge and now he's facing a 12-foot wedge shot with a lot on the line.\n\nBig Wedge Golf, UK comedy-golf channel known for challenge formats and on-course banter.\n\nClip from \u201cBig Wedge Golf\u201d \u25b6 Full video on their channel.\n\n#bigwedgegolf #golf #shorts #golfchallenge #bigwedgescallenge #golffail",
+      "creator": "Big Wedge Golf",
+      "blurb": "Big Wedge Golf, UK comedy-golf channel known for challenge formats and on-course banter.",
+      "signal": "deep_mine",
+      "duration": 17,
+      "grade": 92,
+      "note": "DeepMine v3 funny: Golfer predicts 12 feet, swings; camera tracks the ball to the rough slope. He curses, threatens Calix, and blames others from the cart. | vision shot 25 funny 64",
+      "source_url": "https://www.youtube.com/watch?v=7tx1TGqx4y8",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/7tx1TGqx4y8_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/7tx1TGqx4y8_m301.mp4",
+      "tiktok_sound": "TikTok sound: Countless - Official Sound Studio at -20 dB"
+    },
+    {
+      "clip_id": "9toEjulQRPo_m302",
+      "title": "Micah Morris drains a 40-footer for birdie when he needs it",
+      "description": "Micah Morris drains a 40-footer for birdie when he needs it\n\nMicah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.\n\nClip from \u201cMicah Morris\u201d \u25b6 Full video on their channel.\n\n#micahmorris #golf #shorts #golfchallenges #golfvideos #golftips",
+      "creator": "Micah Morris",
+      "blurb": "Micah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.",
+      "signal": "deep_mine",
+      "duration": 13,
+      "grade": 92,
+      "note": "DeepMine v3 shot: Ball rolls into the hole for Micah's birdie; he retrieves it. Opponent then faces a long putt, saying he needs it. | vision shot 68 funny 15",
+      "source_url": "https://www.youtube.com/watch?v=9toEjulQRPo",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/9toEjulQRPo_m302.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/9toEjulQRPo_m302.mp4",
+      "tiktok_sound": "TikTok sound: Stone and Shadow - Martha Hyatt at -20 dB"
+    },
+    {
+      "clip_id": "JMmF1U7LW9I_m301",
+      "title": "Hypes himself as a great putter, then drains the long one",
+      "description": "Hypes himself as a great putter, then drains the long one\n\nHe claims to have great feel, but can he actually sink a putt?\n\nMicah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.\n\nClip from \u201cMicah Morris\u201d \u25b6 Full video on their channel.\n\n#micahmorris #golf #shorts #golffail #puttingstruggles #golfinghumor",
+      "creator": "Micah Morris",
+      "blurb": "Micah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.",
+      "signal": "deep_mine",
+      "duration": 17,
+      "grade": 85,
+      "note": "DeepMine v3 shot: Golfer pumps himself up (\"I am a great putter\"), drains a long putt, score drops to -6, partner fist-pumps and they celebrate. | vision shot 72 funny 55",
+      "source_url": "https://www.youtube.com/watch?v=JMmF1U7LW9I",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/JMmF1U7LW9I_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/JMmF1U7LW9I_m301.mp4",
+      "tiktok_sound": "TikTok sound: Stone and Shadow - Martha Hyatt at -20 dB"
+    },
+    {
+      "clip_id": "KRoqqGNweqk_m301",
+      "title": "Micah Morris drops an 18-footer for eagle chasing 59",
+      "description": "Micah Morris drops an 18-footer for eagle chasing 59\n\nShow this to the friend who thinks 3-under 36 is a good score.\nMicah shoots a 3-under 36, but can he finally make a birdie on the 18th hole?\n\nMicah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.\n\nClip from \u201cMicah Morris\u201d \u25b6 Full video on their channel.\n\n#micahmorris #golf #golfshorts #golfingfail #golfrush #golfingadventures",
+      "creator": "Micah Morris",
+      "blurb": "Micah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.",
+      "signal": "deep_mine",
+      "duration": 18,
+      "grade": 85,
+      "note": "DeepMine v3 shot: Micah putts; scorebug jumps from -1 to -3; he retrieves ball from cup and says his putting's been unbelievably good. | vision shot 75 funny 8",
+      "source_url": "https://www.youtube.com/watch?v=KRoqqGNweqk",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/KRoqqGNweqk_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/KRoqqGNweqk_m301.mp4",
+      "tiktok_sound": "TikTok sound: We Wish You A Merry Christmas (TikTok Version 1) - Elsa Japasal at -20 dB"
+    },
+    {
+      "clip_id": "Lk9qJdT0hS4_m302",
+      "title": "Chip over the bunker rolls up close to the flag",
+      "description": "Chip over the bunker rolls up close to the flag\n\nMicah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.\n\nClip from \u201cMicah Morris\u201d \u25b6 Full video on their channel.\n\n#micahmorris #bobdoessports #golf #shorts #reels #funny",
+      "creator": "Micah Morris",
+      "blurb": "Micah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.",
+      "signal": "deep_mine",
+      "duration": 16,
+      "grade": 92,
+      "note": "DeepMine v3 shot: Golfer chips over a bunker; ball rolls up close to the flag. Opponent praises it, then they discuss where it landed. | vision shot 76 funny 28",
+      "source_url": "https://www.youtube.com/watch?v=Lk9qJdT0hS4",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/Lk9qJdT0hS4_m302.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/Lk9qJdT0hS4_m302.mp4",
+      "tiktok_sound": "TikTok sound: We Wish You A Merry Christmas (TikTok Version 1) - Elsa Japasal at -20 dB"
+    },
+    {
+      "clip_id": "fQXUZMsmrKg_m302",
+      "title": "63-foot eagle putt rolls right off the green",
+      "description": "63-foot eagle putt rolls right off the green\n\nYour buddy who thinks he's a pro but can't even stay on the green needs to see this.\nMicah Morris's hilarious reaction to a wayward shot at Michigan's best golf course\n\nMicah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.\n\nClip from \u201cMicah Morris\u201d \u25b6 Full video on their channel.\n\n#micahmorris #golf #golftips #golffail #golfcourse #golflife",
+      "creator": "Micah Morris",
+      "blurb": "Micah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.",
+      "signal": "deep_mine",
+      "duration": 18,
+      "grade": 92,
+      "note": "DeepMine v3 funny: Golfer hits a long putt, pleads \"sit, settle, Nellie\" as it rolls off the green, then gets teased for hitting it hard. | vision shot 25 funny 61",
+      "source_url": "https://www.youtube.com/watch?v=fQXUZMsmrKg",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/fQXUZMsmrKg_m302.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/fQXUZMsmrKg_m302.mp4",
+      "tiktok_sound": "TikTok sound: Digital Horizon - Blinking Frog Blast at -20 dB"
+    },
+    {
+      "clip_id": "hsqbxnaUCkI_m301",
+      "title": "Micah drains a 14.5-foot birdie on 16 to reach -5",
+      "description": "Micah drains a 14.5-foot birdie on 16 to reach -5\n\nMatt's got a stroke going into 17, and it's a huge put, but does that give him an edge over Micah in the bet?\n\nMicah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.\n\nClip from \u201cMicah Morris\u201d \u25b6 Full video on their channel.\n\n#micahmorris #golf #shorts #golftips #golffail #golfbet",
+      "creator": "Micah Morris",
+      "blurb": "Micah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.",
+      "signal": "deep_mine",
+      "duration": 17,
+      "grade": 92,
+      "note": "DeepMine v3 shot: Micah sinks a birdie putt on 16, scoreboard moves to -5, he shouts \"Yes!\", then explains how important it was. | vision shot 72 funny 12",
+      "source_url": "https://www.youtube.com/watch?v=hsqbxnaUCkI",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/hsqbxnaUCkI_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/hsqbxnaUCkI_m301.mp4",
+      "tiktok_sound": "TikTok sound: Moonlit Allegro - Lazy Laundry Day at -20 dB"
+    },
+    {
+      "clip_id": "k6pYwwn0tQk_m301",
+      "title": "Approach wedges against the flagstick, but does it count?",
+      "description": "Approach wedges against the flagstick, but does it count?\n\nGolfer freaks out after his ball goes into a hole, only to realize it's actually in the wind rule.\n\nBig Wedge Golf, UK comedy-golf channel known for challenge formats and on-course banter.\n\nClip from \u201cBig Wedge Golf\u201d \u25b6 Full video on their channel.\n\n#bigwedgegolf #golf #shorts #golffail #windrule #golfgate",
+      "creator": "Big Wedge Golf",
+      "blurb": "Big Wedge Golf, UK comedy-golf channel known for challenge formats and on-course banter.",
+      "signal": "deep_mine",
+      "duration": 18,
+      "grade": 92,
+      "note": "DeepMine v3 shot: Approach reaches the flag; players rush up, find ball wedged against flagstick atop raised cup, then debate whether it counts. | vision shot 83 funny 66",
+      "source_url": "https://www.youtube.com/watch?v=k6pYwwn0tQk",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/k6pYwwn0tQk_m301.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/k6pYwwn0tQk_m301.mp4",
+      "tiktok_sound": "TikTok sound: Digital Horizon - Blinking Frog Blast at -20 dB"
+    },
+    {
+      "clip_id": "k6pYwwn0tQk_m302",
+      "title": "Randy sinks a curving putt to win it, group erupts",
+      "description": "Randy sinks a curving putt to win it, group erupts\n\nShow this to the friend who thinks he's got the skills to beat the pro.\nRandy wins the video with a sick shot, but what's the real rule he's on?\n\nBig Wedge Golf, UK comedy-golf channel known for challenge formats and on-course banter.\n\nClip from \u201cBig Wedge Golf\u201d \u25b6 Full video on their channel.\n\n#bigwedgegolf #golf #shorts #golftips #golfvideos #golfclips",
+      "creator": "Big Wedge Golf",
+      "blurb": "Big Wedge Golf, UK comedy-golf channel known for challenge formats and on-course banter.",
+      "signal": "deep_mine",
+      "duration": 18,
+      "grade": 95,
+      "note": "DeepMine v3 shot: Golfer putts toward the flag amid \"wait for it\"; ball nears the hole, players shout \"Randy,\" declare the video won, hug and chat. | vision shot 72 funny 28",
+      "source_url": "https://www.youtube.com/watch?v=k6pYwwn0tQk",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/k6pYwwn0tQk_m302.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/k6pYwwn0tQk_m302.mp4",
+      "tiktok_sound": "TikTok sound: Moonlit Allegro - Lazy Laundry Day at -20 dB"
+    },
+    {
+      "clip_id": "lXBJ8LEpP4c_m302",
+      "title": "\u00c5berg rolls in a birdie putt to tie Micah Morris",
+      "description": "\u00c5berg rolls in a birdie putt to tie Micah Morris\n\nMicah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.\n\nClip from \u201cMicah Morris\u201d \u25b6 Full video on their channel.\n\n#golf #shorts #golfchallenges #micahmorris #golftips #golfvideo",
+      "creator": "Micah Morris",
+      "blurb": "Micah Morris, long-hitting creator (formerly Good Good) with course vlogs, challenges and shot-making golf.",
+      "signal": "deep_mine",
+      "duration": 22,
+      "grade": 92,
+      "note": "DeepMine v3 shot: Birdie graphic after first putt; player reads and rolls a long putt, 'Birdie' graphic appears, 'What a putt', ball retrieved. | vision shot 72 funny 12",
+      "source_url": "https://www.youtube.com/watch?v=lXBJ8LEpP4c",
+      "provenance": "repost: youtube.com",
+      "content_type": "comedy",
+      "type": "comedy",
+      "media_type": "video",
+      "check_manifest": {
+        "content_type": "comedy",
+        "order": [
+          "provenance",
+          "db_truth",
+          "asset_exists",
+          "brand_safety",
+          "pixel_format"
+        ],
+        "passed": true,
+        "checks": [
+          {
+            "check": "provenance",
+            "applicable": true,
+            "passed": true,
+            "reason": "known origin \u2014 repost: youtube.com (allowed)"
+          },
+          {
+            "check": "db_truth",
+            "applicable": true,
+            "passed": true,
+            "reason": "DB status='pending' confirmed live"
+          },
+          {
+            "check": "asset_exists",
+            "applicable": true,
+            "passed": true,
+            "reason": "asset present on disk"
+          },
+          {
+            "check": "brand_safety",
+            "applicable": true,
+            "passed": true,
+            "reason": "no brand-safety exclusion"
+          },
+          {
+            "check": "pixel_format",
+            "applicable": false,
+            "passed": null,
+            "reason": "not applicable for content_type=comedy"
+          }
+        ]
+      },
+      "media_url": "https://erlightbourn-source.github.io/clipjohnson-clips/lXBJ8LEpP4c_m302.mp4",
+      "video_url": "https://erlightbourn-source.github.io/clipjohnson-clips/lXBJ8LEpP4c_m302.mp4",
+      "tiktok_sound": "TikTok sound: 7 years to come - DJ BAI at -20 dB"
+    }
+  ]
 }
